@@ -1,6 +1,8 @@
 # Dial
 
-It's like if Brainfuck and a clock had a modular arithmetic baby. Mostly just a little teaching tool to show how a reversible language works.
+It's like if Brainfuck and a clock had a modular arithmetic baby.
+
+Mostly just a little teaching tool to show how a reversible language works.
 
 ## Mental Model
 
